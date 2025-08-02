@@ -1,0 +1,1 @@
+[![Java CI with Gradle](https://github.com/Nadimihka/MyQA-Selenium/actions/workflows/gradle.yml/badge.svg)](https://github.com/Nadimihka/MyQA-Selenium/actions/workflows/gradle.yml)
